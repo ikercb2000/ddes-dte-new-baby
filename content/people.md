@@ -59,4 +59,4 @@ The first cohort joined in September 2025. Students helped design their training
 
 In [Experience of First Term]({{< relref "/posts/news/2026-01-08-first-term-dte-experience" >}}), Alex Williams describes sharing an office, meeting researchers across the School and finding a community through board games and coffee breaks.
 
-At [cohort meetings]({{< relref "/programme#cohort-meetings" >}}), students share ideas from their research and explore questions outside their own fields.
+At [cohort meetings]({{< relref "/programme#year-one" >}}), students share ideas from their research and explore questions outside their own fields.
