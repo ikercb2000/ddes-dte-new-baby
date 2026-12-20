@@ -18,7 +18,7 @@ Our doctoral training environment (DTE) brings together students from across sci
 You’ll work with the programme directors to plan your training around what you already know and what you want to learn. Your year combines three kinds of work.
 
 - **Individual study.** You can follow selected university units. Short research tasks and mini-projects take the place of the usual exams and coursework.
-- **Cohort projects.** You’ll study scientific machine learning and large-scale data engineering together, then tackle problems brought to the group by researchers and industry partners. During [Modelling Week]({{< relref "/posts/2026-12-20-modelling-week" >}}), the 2026 cohort explored how to schedule air taxis and plan care on virtual wards.
+- **Cohort projects.** You’ll study scientific machine learning and large-scale data engineering together, then tackle problems brought to the group by researchers and industry partners. During [Modelling Week]({{< relref "/posts/news/2026-12-20-modelling-week" >}}), the 2026 cohort explored how to schedule air taxis and plan care on virtual wards.
 - **Research trials.** You’ll work with potential supervisors on small projects. These give you a chance to test a method, learn how a research group works and decide which ideas merit further investigation.
 
 By the end of the year, you’ll have written a proposal and assembled a supervisory team. [Explore research areas at Bristol]({{< relref "/research" >}}).

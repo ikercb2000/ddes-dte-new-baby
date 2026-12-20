@@ -68,7 +68,7 @@ button { cursor: pointer; font: inherit; }
   position: relative;
   text-align: center;
   color: var(--white);
-  background: var(--crimson) url("../img/institutional-crimson-topography.svg") center / cover;
+  background: var(--crimson) url("../img/site/institutional-crimson-topography.svg") center / cover;
 }
 .hero {
   min-height: clamp(548px, 69svh, 735px);

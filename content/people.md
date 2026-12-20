@@ -11,7 +11,7 @@ David Barton and Eddie Wilson co-direct DDES. They help students plan their firs
 {{< director
   name="David A. W. Barton"
   role="Professor of Computational and Experimental Mathematics"
-  photo="DavidBarton.jpg"
+  photo="david-barton.jpg"
   email="David.Barton@bristol.ac.uk"
   university="https://www.bristol.ac.uk/people/person/David-Barton-918639cf-46bc-4b95-a1c8-53ad6dbed42c/"
   research="https://research-information.bris.ac.uk/en/persons/david-a-w-barton/"
@@ -55,8 +55,8 @@ Eddie holds a doctorate from the University of Oxford. At Bristol, he also works
 
 ## Life in the cohort
 
-The first cohort joined in September 2025. Students helped design their training from [their first day at Bristol]({{< relref "/posts/2025-09-15-first-day" >}}).
+The first cohort joined in September 2025. Students helped design their training from [their first day at Bristol]({{< relref "/posts/news/2025-09-15-first-day" >}}).
 
-In [Experience of First Term]({{< relref "/posts/2026-01-08-First-Term-DTE-Experience" >}}), Alex Williams describes sharing an office, meeting researchers across the School and finding a community through board games and coffee breaks.
+In [Experience of First Term]({{< relref "/posts/news/2026-01-08-first-term-dte-experience" >}}), Alex Williams describes sharing an office, meeting researchers across the School and finding a community through board games and coffee breaks.
 
 At [cohort meetings]({{< relref "/programme#cohort-meetings" >}}), students share ideas from their research and explore questions outside their own fields.

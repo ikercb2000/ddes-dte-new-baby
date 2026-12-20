@@ -2,7 +2,7 @@
 title = 'Biography: Iker Caballero Bragagnini'
 date = 2025-09-25
 author = 'Iker Caballero Bragagnini'
-photo = 'img/iker-caballero-bragagnini.jpg'
+photo = 'img/people/iker-caballero-bragagnini.jpg'
 photoCropTop = 8
 website = 'https://ikercb2000.github.io/'
 linkedin = 'https://www.linkedin.com/in/iker-ca-br'

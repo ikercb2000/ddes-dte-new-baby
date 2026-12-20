@@ -16,7 +16,7 @@ Start with the [School’s research groups]({{< param "school" >}}#research). Lo
 
 Scientific machine learning brings knowledge of physical or biological systems into the way a model learns from data. Mathematical modelling lets you test how a system might behave under different conditions. Data engineering helps you organise and process the observations needed to check those predictions.
 
-For an example of computing at Bristol, read about [Isambard-AI and its potential uses in drug discovery and climate research]({{< relref "/posts/2025-01-19-isambard-ai" >}}).
+For an example of computing at Bristol, read about [Isambard-AI and its potential uses in drug discovery and climate research]({{< relref "/posts/news/2025-01-19-isambard-ai" >}}).
 
 ## Choosing a supervisor
 

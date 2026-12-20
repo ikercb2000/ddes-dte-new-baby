@@ -18,8 +18,8 @@ The applications will be dealt with in two rounds
 
 To guarantee that we consider your application, please apply as soon as possible.
 
-Details on the programme itself can be found on the [more information page]({{< relref "/posts/2025-12-08-dte-details" >}}).
+Details on the programme itself can be found on the [more information page]({{< relref "/posts/admissions/2025-12-08-dte-details" >}}).
 
 At the University of Bristol, we strive to build a culture of inclusion and empathy where people can be themselves at work, recognising the value that diversity of people, perspective and experience bring to our ability to innovate and to maintain our position as a leading research-intensive university.
 
-![The logo of the School of Engineering Mathematics and Technology](/img/semt-logo.jpg)
+![The logo of the School of Engineering Mathematics and Technology](/img/news/semt-logo.jpg)

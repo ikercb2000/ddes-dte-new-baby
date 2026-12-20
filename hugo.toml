@@ -8,8 +8,13 @@ prospectus = "https://www.bristol.ac.uk/study/postgraduate/research/data-driven-
 homeTitle = "Data-Driven Engineering and Sciences"                                     # Set a different text for the header on the home page
 subtitle = "A cohort-based doctoral training environment at the University of Bristol"
 mainSections = ["post", "posts"]
-logo = "img/uob-square.svg"                                                            # Expecting square dimensions
+logo = "img/site/uob-square.svg"                                                            # Expecting square dimensions
 dateFormat = "2 January 2006"
 
 [Params.author]
 name = "David A. W. Barton"
+
+# Posts live in subfolders (news/, admissions/, bios/<cohort>/) but are published
+# at /posts/<file name>/, so the folders don't change any URL.
+[permalinks.page]
+posts = '/posts/:contentbasename/'
