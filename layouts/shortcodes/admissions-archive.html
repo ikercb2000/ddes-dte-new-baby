@@ -1,0 +1,5 @@
+<ul class="archive">
+  {{ range (where site.RegularPages "Params.entry" (int (.Get 0))).ByDate.Reverse }}
+    <li><a href="{{ .RelPermalink }}">{{ .Description | default .Title }}</a></li>
+  {{ end }}
+</ul>

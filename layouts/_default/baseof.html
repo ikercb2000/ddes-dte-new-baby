@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#991B1B">
+  {{- if eq hugo.Environment "preview" }}
+  <meta name="robots" content="noindex, nofollow">
+  {{- end }}
+  <title>{{ if .IsHome }}{{ site.Params.homeTitle }}{{ else }}{{ .Title }}{{ end }} | {{ site.Title }}</title>
+  <meta name="description" content="{{ if .Description }}{{ .Description }}{{ else if .IsPage }}{{ .Summary | plainify | htmlUnescape | truncate 160 }}{{ else }}{{ site.Params.subtitle }}{{ end }}">
+  <link rel="icon" href="{{ site.Params.logo | relURL }}">
+  <link rel="preload" href="{{ "fonts/dm-sans.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
+  {{ with .OutputFormats.Get "rss" }}<link rel="alternate" href="{{ .RelPermalink }}" type="application/rss+xml">{{ end }}
+  <script defer src="{{ "js/menu.js" | relURL }}"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    {{ partial "brand.html" . }}
+    <button class="toggle" aria-expanded="false" aria-controls="navigation">Menu</button>
+    <nav aria-label="Main" id="navigation">
+      {{ range slice "/programme" "/research" "/people" "/admissions" "/posts" }}
+        {{ with site.GetPage . }}
+          <a href="{{ .RelPermalink }}"{{ if eq .RelPermalink $.RelPermalink }} aria-current="page"{{ end }}>{{ .LinkTitle }}</a>
+        {{ end }}
+      {{ end }}
+      <a href="#contact">Contact us</a>
+    </nav>
+  </header>
+  <main id="main">{{ block "main" . }}{{ end }}</main>
+  <footer id="contact">
+    <div class="wrap">
+      <div class="contact">
+        {{ partial "brand.html" . }}
+        <div>
+          <h2>Contact the programme directors</h2>
+          <a href="mailto:David.Barton@bristol.ac.uk">David.Barton@bristol.ac.uk</a>
+          <a href="mailto:RE.Wilson@bristol.ac.uk">RE.Wilson@bristol.ac.uk</a>
+        </div>
+        {{ partial "university.html" . }}
+      </div>
+      <small>© {{ now.Year }} {{ site.Title }} · University of Bristol</small>
+    </div>
+  </footer>
+</body>
+</html>

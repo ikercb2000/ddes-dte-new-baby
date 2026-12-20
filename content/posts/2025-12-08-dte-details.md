@@ -1,6 +1,9 @@
 +++
 title = 'More information about the DDES DTE for 2026/27'
 date = 2025-12-08
+type = 'intake'
+entry = 2026
+description = 'Funding, teaching, application documents and selection for September 2026'
 +++
 
 
@@ -126,7 +129,7 @@ believe of the PhD experience.
     -   Your referees should be academics who can comment on your
         academic ability and potential for research. **Do not put down Prof David Barton or Prof Eddie Wilson as referees.**
 
-    -   Supervisor suitability form (submit under the Other Information section): download the [partially completed supervisor suitability form](/ddes-dte/assets/supervisor-suitability-form.docx); complete this form (the four
+    -   Supervisor suitability form (submit under the Other Information section): download the [partially completed supervisor suitability form](/assets/supervisor-suitability-form.docx); complete this form (the four
         highlighted sections only) and submit with your application. 
 
     -   Research proposal: submit a blank PDF or a copy of this webpage.

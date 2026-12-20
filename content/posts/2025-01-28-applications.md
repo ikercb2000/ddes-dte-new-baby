@@ -1,6 +1,9 @@
 +++
 title = 'Applying to the Data-Driven Engineering and Sciences PhD Programme'
 date = 2025-01-28
+type = 'intake'
+entry = 2025
+description = 'Application guidance for September 2025 entry'
 +++
 
 We are building a new cohort-based PhD
@@ -136,7 +139,7 @@ your application to the new programme when it is fully registered.
 
 3.  Notes on specific documents requested:
 
-    -   Supervisor suitability form: download the [partially completed supervisor suitability form](/ddes-dte/assets/supervisor-suitability-form.docx); complete this form (the four
+    -   Supervisor suitability form: download the [partially completed supervisor suitability form](/assets/supervisor-suitability-form.docx); complete this form (the four
         highlighted sections only) and submit with your application. 
 
     -   Personal statement: highlight your motivation for applying for

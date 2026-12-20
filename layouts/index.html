@@ -1,0 +1,70 @@
+{{ define "main" }}
+  <section class="banner hero">
+    <div>
+      <h1>{{ site.Params.homeTitle }}</h1>
+      <p>{{ site.Params.subtitle }}</p>
+    </div>
+    <a class="down" href="#about" aria-label="About DDES"></a>
+  </section>
+  <div class="institutions">
+    <div class="wrap">
+      {{ partial "university.html" . }}
+      <a class="school" href="{{ site.Params.school }}">School of Engineering <br>Mathematics and Technology</a>
+    </div>
+  </div>
+  <div class="wrap">
+    <section id="about" class="section feature">
+      <div>
+        <h2>What is DDES?</h2>
+        {{ .Content }}
+        <a id="programme" class="button" href="{{ "programme/" | relURL }}">Explore the programme</a>
+      </div>
+      <figure>
+        <img src="{{ "img/bristol-robotics-laboratory.jpg" | relURL }}" alt="Equations for the motion of a robotic arm written on a glass partition inside Bristol Robotics Laboratory" width="800" height="673" loading="lazy">
+        <figcaption>
+          <a href="https://commons.wikimedia.org/wiki/File:Bristol_robotics_laboratory_(2871380648).jpg">Bristol Robotics Laboratory</a> · Anders Sandberg, 2008 · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>
+        </figcaption>
+      </figure>
+    </section>
+    <section class="section feature research">
+      <img src="{{ "img/bristol.webp" | relURL }}" alt="The Merchant Venturers Building and Wills Memorial Building at the University of Bristol" width="1480" height="984" loading="lazy">
+      <div>
+        <h2>Research at Bristol</h2>
+        <p>What can a mathematical model tell us about an epidemic, a robot or a quantum network? Our students use data to investigate questions across engineering and science.</p>
+        <p>In the School of Engineering Mathematics and Technology, you can work with researchers and industry partners to test ideas before choosing a supervisor.</p>
+        <a class="button" href="{{ "research/" | relURL }}">Explore research areas</a>
+      </div>
+    </section>
+  </div>
+  <section id="admissions">
+    <div class="banner admissions">
+      <div>
+        {{ with site.GetPage "/admissions" }}
+          <h2>{{ .Title }}</h2>
+          {{ .Summary }}
+          <a class="button" href="{{ .RelPermalink }}">How to apply</a>
+        {{ end }}
+      </div>
+      <img src="{{ "img/wills-memorial.jpg" | relURL }}" alt="Students on the staircase beneath the vaulted ceiling of the Wills Memorial Building" width="814" height="460" loading="lazy">
+    </div>
+  </section>
+  <div class="wrap">
+    <section id="students" class="section cohort">
+      <div>
+        <h2>Life in the cohort</h2>
+        <a href="{{ "people/" | relURL }}">Meet our students and directors →</a>
+      </div>
+      {{ with site.GetPage "/posts/2026-01-08-First-Term-DTE-Experience" }}
+        <figure>
+          <blockquote>“Working together as a small team in a shared office has fostered close connections and enabled effective exchange of knowledge drawn from our diverse academic backgrounds.”</blockquote>
+          <figcaption>{{ .Params.author }} · <a href="{{ .RelPermalink }}">{{ .Title }}</a></figcaption>
+        </figure>
+      {{ end }}
+    </section>
+    <section class="section">
+      <h2>Latest news</h2>
+      {{ partial "articles.html" (first 3 (where site.RegularPages "Type" "posts").ByDate.Reverse) }}
+      <a class="button" href="{{ "posts/" | relURL }}">All news</a>
+    </section>
+  </div>
+{{ end }}

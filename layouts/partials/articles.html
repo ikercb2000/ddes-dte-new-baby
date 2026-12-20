@@ -1,0 +1,10 @@
+<ul class="articles">
+  {{ range . }}
+    <li>
+      <a href="{{ .RelPermalink }}">
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format site.Params.dateFormat }}</time>
+        <span>{{ .Title }}</span>
+      </a>
+    </li>
+  {{ end }}
+</ul>

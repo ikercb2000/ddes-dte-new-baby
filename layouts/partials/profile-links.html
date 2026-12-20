@@ -1,0 +1,15 @@
+{{- $links := slice
+  (dict "key" "university" "icon" "bank"        "label" "University profile")
+  (dict "key" "research"   "icon" "book"        "label" "Research and publications")
+  (dict "key" "scholar"    "icon" "mortarboard" "label" "Google Scholar")
+  (dict "key" "website"    "icon" "globe2"      "label" "Personal website")
+  (dict "key" "linkedin"   "icon" "linkedin"    "label" "LinkedIn")
+-}}
+{{- range $link := $links }}
+  {{- with index $ $link.key }}
+    <a class="profile-link" href="{{ . }}">
+      <span aria-hidden="true">{{ readFile (printf "static/icons/bootstrap/%s.svg" $link.icon) | safeHTML }}</span>
+      {{ $link.label }}
+    </a>
+  {{- end }}
+{{- end }}

@@ -1,0 +1,18 @@
+{{- $news := (where .RegularPagesRecursive "Type" "posts").ByDate.Reverse -}}
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ site.Title }} · {{ if .IsHome }}News{{ else }}{{ .Title }}{{ end }}</title>
+    <link>{{ .Permalink }}</link>
+    <description>News from {{ site.Params.homeTitle }} at the University of Bristol</description>
+    {{ with .OutputFormats.Get "rss" }}<atom:link href="{{ .Permalink }}" rel="self" type="application/rss+xml"/>{{ end }}
+    {{ range $news }}
+      <item>
+        <title>{{ .Title }}</title>
+        <link>{{ .Permalink }}</link>
+        <guid>{{ .Permalink }}</guid>
+        <pubDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</pubDate>
+        <description>{{ .Summary | plainify | htmlUnescape }}</description>
+      </item>
+    {{ end }}
+  </channel>
+</rss>

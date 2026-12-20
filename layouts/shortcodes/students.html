@@ -1,0 +1,16 @@
+<div class="students">
+  {{ $profiles := where site.RegularPages "Type" "profile" }}
+  {{ range (where $profiles "Params.cohort" (int (.Get 0))).ByTitle }}
+    <a href="{{ .RelPermalink }}">
+      <div class="student-heading">
+        {{ if .Params.photo }}
+          <img src="{{ .Params.photo | relURL }}" alt="" width="80" height="100" loading="lazy"
+            {{ with .Params.photoCropTop }}style="object-position: center bottom; object-view-box: inset({{ . }}% 0 0)"{{ end }}>
+        {{ end }}
+        <h4>{{ .Params.author }}</h4>
+      </div>
+      <p>{{ .Description }}</p>
+      <span>Read biography →</span>
+    </a>
+  {{ end }}
+</div>

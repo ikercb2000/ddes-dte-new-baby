@@ -1,0 +1,17 @@
+{{ define "main" }}
+  <div class="banner page-heading">
+    <h1>{{ .Title }}</h1>
+  </div>
+  <div class="wrap section">
+    {{ .Content }}
+    {{ if eq .Section "posts" }}
+      {{ partial "articles.html" (where .Pages "Type" "posts").ByDate.Reverse }}
+      <nav class="related" aria-label="Other articles">
+        <a href="{{ "people/" | relURL }}#students">Student biographies →</a>
+        <a href="{{ "admissions/" | relURL }}#previous-intakes">Previous admissions calls →</a>
+      </nav>
+    {{ else }}
+      {{ partial "articles.html" .Pages.ByDate.Reverse }}
+    {{ end }}
+  </div>
+{{ end }}

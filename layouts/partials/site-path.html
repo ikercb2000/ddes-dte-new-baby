@@ -1,0 +1,10 @@
+{{- /* Resolve a site-root path such as "/img/photo.jpg" against baseURL, so
+  content works wherever the site is served (e.g. /ddes-dte/ or a preview).
+  Absolute, protocol-relative, page-relative and already-resolved URLs
+  (such as relref output) are returned unchanged. */ -}}
+{{- $dest := . -}}
+{{- $base := (urls.Parse site.BaseURL).Path -}}
+{{- if and (strings.HasPrefix $dest "/") (not (strings.HasPrefix $dest "//")) (not (strings.HasPrefix $dest $base)) -}}
+  {{- $dest = relURL (strings.TrimPrefix "/" $dest) -}}
+{{- end -}}
+{{- return $dest -}}

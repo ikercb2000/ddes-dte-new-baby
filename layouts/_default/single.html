@@ -1,0 +1,41 @@
+{{ define "main" }}
+  <article>
+    <header class="banner page-heading">
+      {{ if eq .Type "profile" }}
+        <a class="cohort-link" href="{{ "people/" | relURL }}#cohort-{{ .Params.cohort }}">September {{ .Params.cohort }} cohort</a>
+        <h1>{{ .Params.author }}</h1>
+        <p>{{ .Description }}</p>
+      {{ else }}
+        <h1>{{ .Title }}</h1>
+        <p><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format site.Params.dateFormat }}</time> · {{ .Params.author | default site.Params.author.name }}</p>
+      {{ end }}
+    </header>
+    <div class="wrap prose section">
+      {{ if eq .Type "intake" }}
+        <p class="archive-note"><strong>Archived · September {{ .Params.entry }} entry</strong>
+          Applications for this intake have closed. <a href="{{ "admissions/" | relURL }}">See admissions guidance</a>.</p>
+      {{ end }}
+      {{ if and (eq .Type "profile") (or .Params.photo .Params.website .Params.linkedin) }}
+        <div class="student-bio{{ if not .Params.photo }} without-photo{{ end }}">
+          <div class="student-portrait">
+            {{ if .Params.photo }}
+              <img src="{{ .Params.photo | relURL }}" alt="{{ .Params.author }}" width="160" height="200"
+                {{ with .Params.photoCropTop }}style="object-position: center bottom; object-view-box: inset({{ . }}% 0 0)"{{ end }}>
+            {{ end }}
+            {{ partial "profile-links.html" .Params }}
+          </div>
+          <div>{{ .Content }}</div>
+        </div>
+      {{ else }}
+        {{ .Content }}
+      {{ end }}
+      {{ if eq .Type "profile" }}
+        <a class="button" href="{{ "people/" | relURL }}#cohort-{{ .Params.cohort }}">← Meet the {{ .Params.cohort }} cohort</a>
+      {{ else if eq .Type "intake" }}
+        <a class="button" href="{{ "admissions/" | relURL }}#previous-intakes">← Previous intakes</a>
+      {{ else }}
+        <a class="button" href="{{ .Parent.RelPermalink }}">← All news</a>
+      {{ end }}
+    </div>
+  </article>
+{{ end }}

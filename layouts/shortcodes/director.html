@@ -1,0 +1,14 @@
+<section class="director" id="{{ .Get "name" | anchorize }}">
+  <header>
+    <img src="{{ printf "img/%s" (.Get "photo") | relURL }}" alt="" width="148" height="148" loading="lazy">
+    <div>
+      <h3>Professor {{ .Get "name" }}</h3>
+      <p>{{ .Get "role" }}</p>
+      <a href="mailto:{{ .Get "email" }}">{{ .Get "email" }}</a>
+    </div>
+  </header>
+  {{ .Inner | markdownify }}
+  <div class="director-links">
+    {{ partial "profile-links.html" .Params }}
+  </div>
+</section>

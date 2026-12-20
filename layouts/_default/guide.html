@@ -1,0 +1,14 @@
+{{ define "main" }}
+  <header class="banner page-heading">
+    <h1>{{ .Title }}</h1>
+  </header>
+  <div class="wrap guide">
+    <aside aria-label="Page contents">
+      <strong>On this page</strong>
+      {{ .TableOfContents }}
+    </aside>
+    <div class="prose">
+      {{ .Content }}
+    </div>
+  </div>
+{{ end }}

@@ -2,9 +2,11 @@
 title = 'Biography: Jens Friedel'
 date = 2025-09-25
 author = 'Jens Friedel'
+photo = 'img/JF_profile.jpg'
+type = 'profile'
+cohort = 2025
+description = 'Computational models of epidemics, opinion formation and social dynamics.'
 +++
-
-![Me standing in front of a blackboard.](/ddes-dte/img/JF_profile.jpg)
 
 I studied Physics at the Universities of Bayreuth and Göttingen, with a focus on nonlinear and computational methods. As a member of the Complex Systems Theory group at the Max Planck Institute for Dynamics and Self-Organization, I contributed to research on epidemiological modelling and opinion formation dynamics.
 
