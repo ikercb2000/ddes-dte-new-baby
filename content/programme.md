@@ -23,17 +23,17 @@ You’ll work with the programme directors to plan your training around what you
 
 By the end of the year, you’ll have written a proposal and assembled a supervisory team. [Explore research areas at Bristol]({{< relref "/research" >}}).
 
-## Years two to four
-
-You’ll carry out your own research with your supervisors. Your cohort continues to meet and work together, even as individual projects take you into different fields.
-
-## Cohort meetings
+### Cohort meetings
 
 In regular meetings with the programme directors, you and your fellow students choose topics to explore together. You might bring a question from your own research, explain a method you’ve been trying or introduce an idea from a field you’re curious about.
 
 Presenting to people from different disciplines gives you practice in public speaking. You learn to explain technical ideas, design a clear presentation and respond to questions. You also practise taking notes during discussions and turning them into concise written summaries.
 
 When you review a research proposal together, you consider whether the question is clear, whether the methods can answer it and what the researcher could realistically achieve in the time available. Giving constructive feedback helps you spot the same issues in your own writing.
+
+## Years two to four
+
+You’ll carry out your own research with your supervisors. Your cohort continues to meet and work together, even as individual projects take you into different fields.
 
 ## Teaching and supervision
 
